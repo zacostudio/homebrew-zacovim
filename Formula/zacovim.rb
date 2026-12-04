@@ -1,13 +1,13 @@
 class Zacovim < Formula
   desc "Neovim-compatible terminal text editor (command: zvim)"
   homepage "https://github.com/zacostudio/homebrew-zacovim"
-  version "0.1.2"
+  version "0.1.3"
 
   depends_on arch: :arm64
   depends_on :macos
 
   url "https://github.com/zacostudio/homebrew-zacovim/releases/download/v#{version}/zvim-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "e5b43ecc573f30e24b35987b6109757521ceb4670a82fd57a96bce7dd6b919eb"
+  sha256 "01e51484bc1c988f8ce0a86face7d8ee646a4590e997865ef64b8da973a499ae"
 
   def install
     bin.install "zvim"
